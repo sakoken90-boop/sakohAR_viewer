@@ -14,7 +14,7 @@ const meshes = {};                // 名前 → Mesh / LineSegments
 const matsFace = [], matsStr = [];
 let stakeGrp, axisLine, markGrp;
 let kataGrp;                      // ★S93 設計NO 法肩杭（橙の柱）。現況NO杭（stakeGrp）とは 別に 切り替える
-const APP_V = 67;   // ★S154 かご3段を堤防なり（変更案・上流端は巻き込み）に（データだけ）。S124 AR6 の実測標高 9.039（データだけ）。S121 法肩杭を 設計NO. の位置に
+const APP_V = 68;   // ★S162 かご2段を直線配置（変更案・U字溝と平行）に（データだけ）。★S154 かご3段を堤防なり（変更案・上流端は巻き込み）に（データだけ）。S124 AR6 の実測標高 9.039（データだけ）。S121 法肩杭を 設計NO. の位置に
 
 // ★S66 iPhone / iPad で 鋲基準の AR を使うための逃げ道（Variant Launch）
 //   iOS の Safari は WebXR（immersive-ar）を持たないので、既定では
